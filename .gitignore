@@ -1,0 +1,9 @@
+node_modules/
+*.log
+.DS_Store
+# Nunca suba planilhas reais nem backups (dados pessoais / LGPD)
+*.xlsx
+*.xls
+*.csv
+!modelos/*.csv
+SIGA_backup_*.json
